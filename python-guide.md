@@ -11,11 +11,15 @@ The IDEs I prefer for python are:
 - Visual Studio Code
 - Pycharm
 
-## Coding conventions
+## Style
 
-It is important to set a coding convention before you start developing. Some popular coding conventions are
+It is important to set a **coding convention** or **style guide** before you start developing. Some popular coding conventions are:
 - [pep8](https://www.python.org/dev/peps/pep-0008/)
 - [Google Style Guide](https://google.github.io/styleguide/pyguide.html)
+
+The style guide must define the way you name projects, classes, functions and variables.
+
+You can use **pylint** for automating rules in style, so you don't have to manually revise the code.
 
 ## Virtual environments
 
