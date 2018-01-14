@@ -17,7 +17,7 @@ In this wiki I will cover the following topics with the goal of being a better d
 
 * [Coding conventions](Coding-conventions)
 * The [developer toolbelt](developer-toolbelt) (IDE, StackOverflow, Github, power phrases, HackerRank)
-* A guide for each language
+* [A guide for each language](guide-for-each-language)
 * Good programming practices (testing, commits, code revission)
 * Programming tools
 * Tutorials
