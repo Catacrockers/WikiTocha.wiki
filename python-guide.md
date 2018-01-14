@@ -17,6 +17,8 @@ It is important to set a coding convention before you start developing. Some pop
 - [pep8](https://www.python.org/dev/peps/pep-0008/)
 - [Google Style Guide](https://google.github.io/styleguide/pyguide.html)
 
+## Virtual environments
+
 ## Find packages
 
 One of the best things of Pyhton is the huge free software community it has. There is a package for everything in Python. You must learn to search for packages and test them. A good way is to use the [Awesome Python](https://github.com/vinta/awesome-python) github repo that contains a list of well-known packages organised by topics.
