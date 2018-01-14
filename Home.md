@@ -15,7 +15,7 @@ The benefits of being a good code developer that uses continuous integration and
 
 In this wiki I will cover the following topics with the goal of being a better developer:
 
-* Coding conventions
+* [Coding conventions](Coding-conventions)
 * The developer toolbelt (IDE, StackOverflow, Github, power phrases, HackerRank)
 * A guide for each language
 * Good programming practices (testing, commits, code revission)
