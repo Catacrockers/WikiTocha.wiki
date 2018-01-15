@@ -35,6 +35,12 @@ Python can be used in a virtual environment like [Conda](https://conda.io/docs/i
 
 `conda create --name yourname python=2.7`     Creates an environment for a python distribution
 
+`conda install PACKAGENAME`                   Installs a package included in Anaconda
+
+`source activate ENVIRONMENT`                 Activates environment
+
+`source deactivate ENVIRONMENT`               Deactivates environment
+
 ## Find packages
 
 One of the best things of Pyhton is the huge free software community it has. There is a package for everything in Python. You must learn to search for packages and test them. A good way is to use the [Awesome Python](https://github.com/vinta/awesome-python) github repo that contains a list of well-known packages organised by topics.
