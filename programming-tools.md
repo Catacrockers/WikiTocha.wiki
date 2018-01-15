@@ -6,3 +6,7 @@ Here are some fundamental programming tools for control version, code analisys, 
 - Gitlab
 - Github
 - Bitbucket/Jira/Confluence
+
+## Jenkins
+
+## Docker
