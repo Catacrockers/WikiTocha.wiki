@@ -23,6 +23,18 @@ You can use **pylint** for automating rules in style, so you don't have to manua
 
 ## Virtual environments
 
+Python can be used in a virtual environment like [Conda](https://conda.io/docs/index.html). The package manager allows to configure environments for projects with the packages you need.
+
+### Install Conda
+
+### Conda cheatsheet
+
+`conda --version`                             Get the current version
+
+`conda update conda`                          Updates version if available
+
+`conda create --name yourname python=2.7`     Creates an environment for a python distribution
+
 ## Find packages
 
 One of the best things of Pyhton is the huge free software community it has. There is a package for everything in Python. You must learn to search for packages and test them. A good way is to use the [Awesome Python](https://github.com/vinta/awesome-python) github repo that contains a list of well-known packages organised by topics.
