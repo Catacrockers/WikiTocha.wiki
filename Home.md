@@ -21,4 +21,5 @@ In this wiki I will cover the following topics with the goal of being a better d
 * [Good programming practices](good-programming-practices) (testing, commits, code revission)
 * [Programming tools](programming-tools)
 * [Tutorials](tutorials)
+* [Unix commands](unix-commands)
 * Useful links
