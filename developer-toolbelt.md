@@ -10,9 +10,11 @@ If you want to be a good developer you just need attitude and know that the foll
 - IDE: Choose the right IDE for your project. There are some IDEs that fit for many languages, but maybe in some cases there is a **"best"** IDE. You must search for and IDE that provides debugging, linting, intellisense, console, profiling, etc. The most important is that you feel confortable with the IDE and it saves you time.
 - Power Phrases: Every developer should have a list of **power phrases** that remind what is important when developing. Power phrases are sacred principles that reveal a truth in programming.
     * **Good developers**
-        * Weeks of programming can save you hours of planning
-        * Good code is its own best documentation. As you're about to add a comment, ask yourself, 'How can I improve the code so that this comment isn't needed?
-        * Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live
+        * > Hours of planning can save you weeks of programming
+        * > Good code is its own best documentation. As you're about to add a comment, ask yourself, 'How can I improve the code so that this comment isn't needed?
+        * > Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live
+        * > Functions should only do one thing, do it right, and do only that.
     * **Bad developers**
-        * It works on my machine
+        * > It works on my machine
+        * > I don't make tests because I don't have time
     
