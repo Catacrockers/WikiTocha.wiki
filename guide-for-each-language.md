@@ -6,6 +6,6 @@ Here is a handy guide for each language I use in programming. This guide gathers
 - C++
 - C
 - Java for Android
-- [Java][java-guide]
+- [Java](java-guide)
 - Bash
 - JavaScript
