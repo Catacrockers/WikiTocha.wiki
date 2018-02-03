@@ -2,7 +2,7 @@
 
 Here are some good programming practices, general for any languages, that stick to the big 3 premises in software development:
 
-- Free from bugs
+- Safe from bugs
 - Easy to understand
 - Ready for change
 
@@ -16,6 +16,15 @@ Static checking provides bug detection before runtime, like wrong types, sintaxi
 Code review is the practice of checking and discussing  code written by others. The main purpose is improving the code quality by finding bugs, making the code clearer, anticipating problems, checking consistency with style standards, etc. 
 
 Also another goal of code review is improving the programmer by learning and teaching each others. It is a way of conversation between programmers using the code review as context.
+
+Some concepts to have in mind when reviewing code are:
+- **Don't repeat yourself**: avoid duplicated code
+- **Have one purpose for each variable**
+- **Use good names**: take your time to thing good names for methods, classes, variables. Names should describe precisely what the code does, and must be short.
+- **Don't use global variables**
+- **Methods return results rather than printing them**
+- **Use whitespace for readability**
+
 
 
 
