@@ -21,7 +21,7 @@ Some concepts to have in mind when reviewing code are:
 - **Don't repeat yourself**: avoid duplicated code, DRY the code out
 - **Don't use numbers, use names that explains the meaning of the value**
 - **Have one purpose for each variable**
-- **Use good names**: take your time to thing good names for methods, classes, variables. Names should describe precisely what the code does, and must be short.
+- **Use good names**: take your time to thing good names for methods, classes, variables. Names should describe precisely what the code does so you don't need comments.
 - **Don't use global variables**
 - **Methods return results rather than printing them**
 - **Use whitespace for readability**
