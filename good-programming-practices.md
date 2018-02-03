@@ -18,7 +18,7 @@ Code review is the practice of checking and discussing  code written by others. 
 Also another goal of code review is improving the programmer by learning and teaching each others. It is a way of conversation between programmers using the code review as context.
 
 Some concepts to have in mind when reviewing code are:
-- **Don't repeat yourself**: avoid duplicated code
+- **Don't repeat yourself**: avoid duplicated code, DRY the code out
 - **Have one purpose for each variable**
 - **Use good names**: take your time to thing good names for methods, classes, variables. Names should describe precisely what the code does, and must be short.
 - **Don't use global variables**
