@@ -8,8 +8,9 @@ Here are some good programming practices, general for any languages, that stick 
 
 ## 1. Static Checking
 
-Static checking provides bug detection before runtime, like wrong types, sintaxis and structure. Many IDEs provide good tools for static checking, which saves a lot of time in writing code. 
+Static checking provides bug detection before runtime, like wrong types, sintaxis and structure. Many IDEs provide good tools for static checking, which saves a lot of time in writing code. You can check a good group of them in the following list categorized by program language:
 
+* https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis
 
 ## 2. Code Review
 
