@@ -6,12 +6,12 @@ Here are some good programming practices, general for any languages, that stick 
 - Easy to understand
 - Ready for change
 
-# 1. Static Checking
+## 1. Static Checking
 
 Static checking provides bug detection before runtime, like wrong types, sintaxis and structure. Many IDEs provide good tools for static checking, which saves a lot of time in writing code. 
 
 
-# 2. Code Review
+## 2. Code Review
 
 Code review is the practice of checking and discussing  code written by others. The main purpose is improving the code quality by finding bugs, making the code clearer, anticipating problems, checking consistency with style standards, etc. 
 
@@ -26,12 +26,14 @@ Some concepts to have in mind when reviewing code are:
 - **Methods return results rather than printing them**
 - **Use whitespace for readability**
 
+## 3. Testing
 
+Writing tests is a very hard task but makes code a lot safer. The goal of testing is to **make the code fail**, find bugs in order to fix them.
 
-
-
-
-
+A good way of development can follow these steps:
+1. Write a specification for a function
+2. Write tests that cover that specification
+3. Write the code. If it passes the tests you are done.
 
 
 
