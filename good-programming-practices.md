@@ -47,6 +47,9 @@ It is a good practice to run **automated tests** regularly so you always know th
 
 Also **regression tests** are a good way to fix bugs that you find. Every time you find a bug in your code you must make a test that elicits that bug, and then fix it so it passes the test. This way you make sure yout test suite will detect that bug if you ever regress.
 
+## 4. Specifications
+
+It is impossible to delegate responsibility for implementing a method unless you have a clear specification that acts as a contract. The client role writes the specification, and the developer implements the code that satisfies the specification.
 
 
 
