@@ -27,7 +27,7 @@ Some concepts to have in mind when reviewing code are:
 - **Use good names**: take your time to think good names for methods, classes, variables. Names should describe precisely what the code does so you don't need comments.
 - **Don't use global variables**
 - **Don't use magic numbers**: magic numbers are numeric values in the code that are placed by the programmer. It is better to use variables instead.
-- **Methods return results rather than printing them**
+- **Methods return results rather than printing them**: It is important returning results for testing purposes too.
 - **Use whitespace for readability**
 
 ## 3. Testing
