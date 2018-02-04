@@ -39,7 +39,9 @@ A good way of development can follow these steps:
 2. Write tests that cover that specification
 3. Write the code. If it passes the tests you are done.
 
-Tests must cover most of the code inside methods.
+Tests must cover most of the code inside methods. Code coverage tools are a good way to detect parts of the code that are never executed.
+
+
 
 
 
