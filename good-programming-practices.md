@@ -34,12 +34,14 @@ Some concepts to have in mind when reviewing code are:
 
 Writing tests is a very hard task but makes code a lot safer. The goal of testing is to **make the code fail**, find bugs in order to fix them.
 
-A good way of development can follow these steps:
+A good way of development  is test-first programming:
 1. Write a specification for a function
 2. Write tests that cover that specification
 3. Write the code. If it passes the tests you are done.
 
-Tests must cover most of the code inside methods. Code coverage tools are a good way to detect parts of the code that are never executed.
+Tests cases can be chosen by input partitioning and boundaries. Also white box testing and statement coverage are a useful tool. Code coverage tools are a good way to detect parts of the code that are never executed.
+
+**Unit-test** each module in **isolation** as much as possible, so you don't depend on the results of some parts of the code that you are not testing.
 
 It is a good practice to run **automated tests** regularly so you always know that changes on the code never make the tests fail, or if they do fail you will be notified inmediately so you can fix the bugs.
 
