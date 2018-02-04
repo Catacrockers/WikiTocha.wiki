@@ -51,9 +51,7 @@ Also **regression tests** are a good way to fix bugs that you find. Every time y
 
 It is impossible to delegate responsibility for implementing a method unless you have a clear specification that acts as a contract. The client role writes the specification, and the developer implements the code that satisfies the specification.
 
-
-
-
+Specification precondition is described by the word *requires*. Specification postcondition is indicated by the word *effects*.
 
 
 
