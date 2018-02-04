@@ -1,6 +1,6 @@
 # Good programming practices
 
-Here are some good programming practices, general for any languages, that stick to the big 3 premises in software development:
+Here are some good programming practices, general for any languages, that stick to the big 3 premises in software development (taken from [Software construction in Java](https://www.edx.org/es/course/software-construction-java-mitx-6-005-1x)):
 
 - Safe from bugs
 - Easy to understand
