@@ -8,22 +8,25 @@ Here are some good programming practices, general for any languages, that stick 
 
 ## 1. Static Checking
 
-Static checking provides bug detection before runtime, like wrong types, sintaxis and structure. Many IDEs provide good tools for static checking, which saves a lot of time in writing code. You can check a good group of them in the following list categorized by program language:
+Static checking provides bug detection before runtime, like wrong types, sintaxis and structure. Many IDEs provide good tools for static checking (even for programming languages that are not statically-typed), which saves a lot of time in writing code. 
+
+You can find some tools for static checking in the following list categorized by programming language:
 
 * https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis
 
 ## 2. Code Review
 
-Code review is the practice of checking and discussing  code written by others. The main purpose is improving the code quality by finding bugs, making the code clearer, anticipating problems, checking consistency with style standards, etc. 
+Code review is the practice of **checking and discussing code written by others**. The main purpose is **improving the code** quality by finding bugs, making the code clearer, anticipating problems, checking consistency with style standards, etc. 
 
-Also another goal of code review is improving the programmer by learning and teaching each others. It is a way of conversation between programmers using the code review as context.
+Also another goal of code review is **improving the programmer** by learning and teaching each others. It is a way of conversation between programmers using the code review as context.
 
 Some concepts to have in mind when reviewing code are:
 - **Don't repeat yourself**: avoid duplicated code, DRY the code out
-- **Put comments where needed**
-- **Have one purpose for each variable**
-- **Use good names**: take your time to thing good names for methods, classes, variables. Names should describe precisely what the code does so you don't need comments.
+- **Put comments where needed**: good comments are those that explain assumptions, specifications for funtions or links from where the code was copied, inspired. Bad comments are those that trye to explain the code because of *bad naming* or because a *method* is needed. 
+- **Have one purpose for each variable**: name the variable so it self explains what its purpuse is
+- **Use good names**: take your time to think good names for methods, classes, variables. Names should describe precisely what the code does so you don't need comments.
 - **Don't use global variables**
+- **Don't use magic numbers**: magic numbers are numeric values in the code that are placed by the programmer. It is better to use variables instead.
 - **Methods return results rather than printing them**
 - **Use whitespace for readability**
 
@@ -35,6 +38,8 @@ A good way of development can follow these steps:
 1. Write a specification for a function
 2. Write tests that cover that specification
 3. Write the code. If it passes the tests you are done.
+
+Tests must cover most of the code inside methods.
 
 
 
