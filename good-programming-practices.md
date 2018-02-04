@@ -41,6 +41,7 @@ A good way of development can follow these steps:
 
 Tests must cover most of the code inside methods. Code coverage tools are a good way to detect parts of the code that are never executed.
 
+It is a good practice to run automated tests regularly so you always know that changes on the code never make the tests fail, or if they do fail you will be notified inmediately so you can fix the bugs.
 
 
 
