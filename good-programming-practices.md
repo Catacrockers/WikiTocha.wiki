@@ -22,8 +22,8 @@ Also another goal of code review is **improving the programmer** by learning and
 
 Some concepts to have in mind when reviewing code are:
 - **Don't repeat yourself**: avoid duplicated code, DRY the code out
-- **Put comments where needed**: good comments are those that explain assumptions, specifications for funtions or links from where the code was copied, inspired. Bad comments are those that trye to explain the code because of *bad naming* or because a *method* is needed. 
-- **Have one purpose for each variable**: name the variable so it self explains what its purpuse is
+- **Put comments where needed**: good comments are those that explain assumptions, specifications for funtions or links from where the code was copied, inspired. Bad comments are those that try to explain the code because of *bad naming* or because a *method* is needed. 
+- **Have one purpose for each variable**: name the variable so it self-explains what its purpose is
 - **Use good names**: take your time to think good names for methods, classes, variables. Names should describe precisely what the code does so you don't need comments.
 - **Don't use global variables**
 - **Don't use magic numbers**: magic numbers are numeric values in the code that are placed by the programmer. It is better to use variables instead.
